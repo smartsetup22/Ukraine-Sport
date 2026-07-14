@@ -1,0 +1,73 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Betking 1" tvg-name="Betking 1" tvg-logo="https://hls.gd/images/chIcons/2575.png",Betking 1
+https://betkinglive.online/betking/video.m3u8
+#EXTINF:-1 tvg-id="Betking 2" tvg-name="Betking 2" tvg-logo="https://hls.gd/images/chIcons/2576.png",Betking 2
+https://betkinglive.online/betking2/video.m3u8
+#EXTINF:-1 tvg-id="Betking 3" tvg-name="Betking 3" tvg-logo="https://hls.gd/images/chIcons/4133.png",Betking 3
+https://betkinglive.online/betking3/video.m3u8
+#EXTINF:-1 tvg-id="Betking 1" tvg-name="Betking 1" tvg-logo="https://footballlive.pp.ua/images/free-1.png",Betking 1
+https://flus-footballive.pp.ua/stream1/video.m3u8?token=FZnkF9GGINbq41
+#EXTINF:-1 tvg-id="Betking 2" tvg-name="Betking 2" tvg-logo="https://footballlive.pp.ua/images/free-2.png",Betking 2
+https://flus-footballive.pp.ua/stream2/video.m3u8?token=FZnkF9GGINbq41
+#EXTINF:-1 tvg-id="Betking 3" tvg-name="Betking 3" tvg-logo="https://footballlive.pp.ua/images/free-3.png",Betking 3
+https://flus-footballive.pp.ua/stream3/video.m3u8?token=FZnkF9GGINbq41
+#EXTINF:-1 tvg-id="Betking 4" tvg-name="Betking 4" tvg-logo="https://footballlive.pp.ua/images/free-4.png",Betking 4
+https://flus-footballive.pp.ua/stream4/video.m3u8?token=FZnkF9GGINbq41
+#EXTINF:-1 tvg-id="Football Live 1" tvg-name="Football Live 1" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 1
+http://ua102.online24.pm:8222/1704/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 2" tvg-name="Football Live 2" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 2
+https://ua101.online24.pm:8443/1705/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 3" tvg-name="Football Live 3" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 3
+https://ua101.online24.pm:8443/1706/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 4" tvg-name="Football Live 4" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 4
+https://ua101.online24.pm:8443/1707/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 5" tvg-name="Football Live 5" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 5
+https://ua102.online24.pm:8443/1708/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 6" tvg-name="Football Live 6" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 6
+https://ua102.online24.pm:8443/1709/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 7" tvg-name="Football Live 7" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 7
+https://ua101.online24.pm:8443/1710/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 8" tvg-name="Football Live 8" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 8
+http://ua101.online24.pm:8222/1711/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 9" tvg-name="Football Live 9" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 9
+http://ua101.online24.pm:8222/1712/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 10" tvg-name="Football Live 10" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 10
+http://ua101.online24.pm:8222/1713/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 11" tvg-name="Football Live 11" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 11
+http://ua103.online24.pm:8222/1714/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 12" tvg-name="Football Live 12" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 12
+http://ua103.online24.pm:8222/1715/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Football Live 13" tvg-name="Football Live 13" tvg-logo="https://footballlive.pp.ua/icon.png",Football Live 13
+http://ua103.online24.pm:8222/1716/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Megogo Спорт" tvg-name="Megogo Спорт" tvg-logo="https://ip-tv.dev/images/ico/megogo-sport.png",Megogo Спорт
+http://ua102.online24.pm:8222/1001/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Setanta Sports Premium HD" tvg-name="Setanta Sports Premium HD" tvg-logo="https://ip-tv.dev/images/ico/5d1013c8-594c-4fb6-a6d1-654df583a246.png",Setanta Sports Premium HD
+http://ua103.online24.pm:8222/1650/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Setanta Sports Ukraine" tvg-name="Setanta Sports Ukraine" tvg-logo="https://ip-tv.dev/images/ico/5d1013c8-594c-4fb6-a6d1-654df583a246.png",Setanta Sports Ukraine
+http://ua102.online24.pm:8222/1434/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Setanta Sports+ Ukraine" tvg-name="Setanta Sports+ Ukraine" tvg-logo="https://ip-tv.dev/images/ico/5d1013c8-594c-4fb6-a6d1-654df583a246.png",Setanta Sports+ Ukraine
+http://ua102.online24.pm:8222/9957/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Sport 1 UA" tvg-name="Sport 1 UA" tvg-logo="https://ukrtvr.org/images/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/Sport%201.png",Sport 1 UA
+http://ua102.online24.pm:8222/2638/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Sport 2 UA" tvg-name="Sport 2 UA" tvg-logo="https://ukrtvr.org/images/%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/Sport%202.png",Sport 2 UA
+http://ua102.online24.pm:8222/2639/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Sport 3 UA" tvg-name="Sport 3 UA" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/c5f510bc-e64e-4bde-a16e-b34d32032cab.png",Sport 3 UA
+http://ua102.online24.pm:8222/2640/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Dynamo Kyiv TV" tvg-name="Dynamo Kyiv TV" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/8572c18a-9907-49f2-b749-d1a5ac0d2f04.png",Dynamo Kyiv TV
+http://ua101.online24.pm:8222/8797/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="UPL TV HD" tvg-name="UPL TV HD" tvg-logo="https://everest24.com.ua/upload/image/news/n_UPL-TV.jpg",UPL TV HD
+http://ua102.online24.pm:8222/523/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="UPL TV 1" tvg-name="UPL TV 1" tvg-logo="https://everest24.com.ua/upload/image/news/n_UPL-TV.jpg",UPL TV 1
+http://ua102.online24.pm:8222/524/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="UPL TV 2" tvg-name="UPL TV 2" tvg-logo="https://everest24.com.ua/upload/image/news/n_UPL-TV.jpg",UPL TV 2
+http://ua102.online24.pm:8222/525/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="UPL TV 3" tvg-name="UPL TV 3" tvg-logo="https://everest24.com.ua/upload/image/news/n_UPL-TV.jpg",UPL TV 3
+http://ua102.online24.pm:8222/526/tracks-v1a1a2/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Equalympic HD" tvg-name="Equalympic HD" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/0d6bc36d-6401-491a-8318-238aa1e1b21f.png",Equalympic HD
+http://ua103.online24.pm:8222/8788/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="DiviSport" tvg-name="DiviSport" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/103d6938-ac74-415a-aa87-2ea3ba66edc8.png",DiviSport
+http://ua103.online24.pm:8222/315/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+#EXTINF:-1 tvg-id="Maincast Sport" tvg-name="Maincast Sport" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/59b437ea-4705-42a8-91db-54ebc788f8c0.png",Maincast Sport
+http://ua102.online24.pm:8222/1994/tracks-v1a1/mono.m3u8?token=632F375BC8243BC
+
+
